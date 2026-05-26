@@ -11,6 +11,16 @@ function init(): HardhatUserConfig {
     solidity: process.env.DEFAULT_SOLIDITY_VERSION || defaultSolidityVersion,
 
     networks: {
+      // https://github.com/eth-clients/sepolia
+      sepolia: {
+        url: "https://rpc.sepolia.org",
+        chainId: 11155111,
+      },
+      // https://github.com/eth-clients/holesky
+      holesky: {
+        url: "https://rpc.holesky.ethpandaops.io",
+        chainId: 17000,
+      },
       customized: {
         url: process.env.JSONRPC_URL || defaultJsonRpcUrl,
         accounts: {
