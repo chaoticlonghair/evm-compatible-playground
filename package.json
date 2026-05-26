@@ -23,8 +23,10 @@
   "homepage": "https://github.com/yangby-cryptape/evm-compatible-playground#readme",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@nomicfoundation/hardhat-web3-v4": "^1.0.0",
     "eth-provider": "^0.13.6",
-    "hardhat": "^2.22.2"
+    "hardhat": "^2.22.2",
+    "web3": "^4.7.0"
   },
   "dependencies": {
     "dotenv": "^16.3.1"

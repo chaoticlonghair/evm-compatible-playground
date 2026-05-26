@@ -5,6 +5,8 @@ function init() {
   components.storage.addTasks();
   components.transfer1.addTasks();
   components.transfern.addTasks();
+  //
+  components.extend.addTasks();
 }
 
 module.exports = { init }
